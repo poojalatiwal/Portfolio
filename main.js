@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
     console.log("Script loaded");
 
-    // ✅ Only run Typed.js if the element exists
+
     const typingElement = document.querySelector(".typing");
     if (typingElement) {
         new Typed(".typing", {
@@ -19,11 +19,9 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Detect current page
     const currentPage = window.location.pathname.split("/").pop().replace(".html", "") || "index";
     console.log("Current page:", currentPage);
 
-    // Link mapping
     const links = {
         "index": "home-link",
         "about": "about-link",
@@ -32,7 +30,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "contact": "contact-link",
     };
 
-    // Add alert if user is already on the page
     for (const [page, linkId] of Object.entries(links)) {
         const linkElement = document.getElementById(linkId);
         if (linkElement && currentPage === page) {
@@ -43,3 +40,10 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 });
+
+const menuIcon = document.querySelector(".menu-icon");
+const navbar = document.querySelector(".navbar");
+
+menuIcon.onclick = () => {
+    navbar.classList.toggle("active");
+};
