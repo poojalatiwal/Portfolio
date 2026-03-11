@@ -6,10 +6,10 @@ document.addEventListener("DOMContentLoaded", function () {
     if (typingElement) {
         new Typed(".typing", {
         strings: [
- "AI & Technology Enthusiast",
+ "AI/ML Enthusiast",
   "Aspiring Software Developer",
   "Aspiring Full Stack Developer",
-  "Java Developer (Fresher)"
+  "Java Developer "
 ],
 
             typeSpeed: 70,
