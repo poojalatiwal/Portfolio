@@ -18,6 +18,52 @@ document.addEventListener("DOMContentLoaded", function () {
             loop: true
         });
     }
+const track = document.querySelector(".project-track");
+const next = document.querySelector(".next");
+const prev = document.querySelector(".prev");
+
+if(track && next && prev){
+
+    const cardWidth = 390;
+
+    next.addEventListener("click", () => {
+
+        track.scrollBy({
+            left: cardWidth,
+            behavior: "smooth"
+        });
+
+    });
+
+    prev.addEventListener("click", () => {
+
+        track.scrollBy({
+            left: -cardWidth,
+            behavior: "smooth"
+        });
+
+    });
+}
+
+const cards = document.querySelectorAll(".project-card");
+let current = 0;
+
+function showCard(index){
+    cards.forEach(card => card.classList.remove("active"));
+    cards[index].classList.add("active");
+}
+
+showCard(0);
+
+document.querySelector(".next").onclick = () => {
+    current = (current + 1) % cards.length;
+    showCard(current);
+};
+
+document.querySelector(".prev").onclick = () => {
+    current = (current - 1 + cards.length) % cards.length;
+    showCard(current);
+};
 
     const currentPage = window.location.pathname.split("/").pop().replace(".html", "") || "index";
     console.log("Current page:", currentPage);

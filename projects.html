@@ -25,127 +25,163 @@
         </nav>
     </header>
 
-    <section class="projects">
-      <div class="projects-container">
-        <h1>My Projects</h1>
+<section class="projects">
 
-<div class="project">
-  <h2>🔹 Campus2Career</h2>
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> MongoDB | Express.js | React.js | Node.js | Tailwind CSS | Groq LLM | ML Models
-  </p>
+    <div class="slider-wrapper">
 
-  <ul class="project-points">
-    <li>Built an AI-powered academic and recruitment platform connecting students and recruiters.</li>
-    <li>Implemented AI-based marksheet analysis to predict domain strengths, academic trends, and placement probability.</li>
-    <li>Developed a Smart Resume Builder with skill-gap detection and career domain recommendations.</li>
-    <li>Created a recruiter dashboard for job posting, candidate insights, and analytics.</li>
-    <li>Integrated an AI chatbot using Groq (Llama 3.3) to answer academic and career queries.</li>
-  </ul>
+    <div class="projects-heading">
+        <h1> My Projects</h1>
+        <p>Projects and applications I have built</p>
+    </div>
 
-  <a href="https://github.com/Rit005/Campus2Career" class="btn-box">View Project(Collaboration)</a>
-</div>
+        <button class="slide-btn prev">
+            <i class='bx bx-chevron-left'></i>
+        </button>
 
-<div class="project">
-  <h2>🔹 Second Brain</h2>
+        <div class="project-track">
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> Python | FastAPI | React.js | PostgreSQL | Qdrant (Vector DB) | Groq LLM | RAG | Whisper | JWT
-  </p>
+            <!-- CARD 1 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-briefcase'></i>
+                </div>
 
-  <ul class="project-points">
-    <li>Built an AI assistant platform supporting general conversational AI and memory-based knowledge retrieval.</li>
-    <li>Implemented a Retrieval-Augmented Generation (RAG) pipeline using vector embeddings and Qdrant for semantic search.</li>
-    <li>Developed a multimodal ingestion system supporting text notes, PDFs, URLs, images, and audio uploads.</li>
-    <li>Enabled voice-to-text conversational AI using Whisper for real-time audio queries.</li>
-    <li>Designed a hybrid storage architecture using PostgreSQL for metadata and Qdrant for vector-based memory retrieval.</li>
-  </ul>
+                <h2>Campus2Career</h2>
 
-  <a href="https://github.com/poojalatiwal/second-brain" class="btn-box">View Project</a>
-</div>
+                <p>
+              Built a full-stack AI-powered academic and recruitment platform
+              that helps students analyze resumes, identify skill gaps,
+              predict placement opportunities, and receive personalized
+              career recommendations using Machine Learning and LLMs.
+                </p>
 
-<div class="project">
-  <h2>🔹 Sahayak </h2>
+                <span class="tech">
+                   MongoDB • Express • React • Node.js • Groq • ML 
+                </span>
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> MERN Stack | Tailwind CSS | Docker | Jenkins | Tesseract OCR | Whisper | IndicNLP | LLM APIs | JWT | Google OAuth
-  </p>
+                <a href="https://github.com/Rit005/Campus2Career" class="btn-box">View Project</a>
+            </div>
 
-  <ul class="project-points">
-    <li>Developed a full-stack grievance management platform allowing users to submit complaints through multiple formats including text, images, PDFs, and audio.</li>
-    <li>Implemented a multilingual AI pipeline integrating Tesseract OCR, Whisper speech-to-text, and IndicNLP translation to process and analyze complaints.</li>
-    <li>Applied LLM-based analysis to automate grievance classification, summarization, keyword extraction, and priority scoring.</li>
-    <li>Built backend microservices for duplicate complaint detection, notification handling, and complaint prioritization.</li>
-    <li>Designed a secure React dashboard with JWT and Google OAuth authentication supporting multiple user roles including citizens, departments, and administrators.</li>
-  </ul>
+            <!-- CARD 2 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-brain'></i>
+                </div>
 
-  <a href="https://github.com/AyushiAnanta/Sahayak" class="btn-box">View Project (Collaboration)</a>
-</div>
+                <h2>Second Brain</h2>
 
-<div class="project">
-  <h2>🔹RSS Trend Detection (Multi-Agent System)</h2>
+                <p>
+                 Developed a personal AI knowledge assistant supporting
+                  multimodal uploads including PDFs, images, audio and URLs.
+                  Implemented vector search using Qdrant and Retrieval-Augmented
+                  Generation for intelligent memory retrieval.
+                </p>
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> Python | LangGraph | Ray | SentenceTransformers | DBSCAN | HDBSCAN | Groq (Llama) | BeautifulSoup
-  </p>
+                <span class="tech">
+                    FastAPI • React • PostgreSQL • Qdrant • RAG • Whisper 
+                </span>
 
-  <ul class="project-points">
-    <li>Designed and implemented a <strong>multi-agent AI pipeline using LangGraph</strong> to automate real-time RSS ingestion, verification, clustering, and summarization of news data.</li>
+                <a href="https://github.com/poojalatiwal/second-brain" class="btn-box">View Project</a>
+            </div>
 
-    <li>Engineered a scalable <strong>data ingestion and preprocessing pipeline</strong> handling <strong>90+ articles per cycle</strong>, converting unstructured web content into structured inputs for AI processing.</li>
+            <!-- CARD 3 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-message-square-detail'></i>
+                </div>
 
-    <li>Developed a <strong>trend detection system using DBSCAN and HDBSCAN</strong> with <strong>cosine similarity on sentence embeddings</strong> to dynamically cluster semantically similar news.</li>
+                <h2>Sahayak</h2>
 
-    <li>Optimized performance using <strong>Ray-based parallel processing</strong> for verification and web scraping, improving scalability and reducing processing latency.</li>
+                <p>
+                    Created a multilingual grievance management platform that
+                    accepts complaints through text, image, PDF and audio formats.
+                    Integrated OCR, speech-to-text and AI-powered classification,
+                    summarization and priority scoring.
+                </p>
 
-    <li>Implemented <strong>LLM-based synthesis using Groq (Llama)</strong> and enabled <strong>LangSmith observability</strong> to generate concise trend summaries and monitor pipeline execution.</li>
-  </ul>
+                <span class="tech">
+                  MERN • OCR • Whisper • Docker • Jenkins • OAuth
+                </span>
 
-  <a href="https://github.com/poojalatiwal/RSS-feed-trend" class="btn-box" target="_blank">View Project</a>
-</div>
+                <a href="https://github.com/AyushiAnanta/Sahayak" class="btn-box">View Project</a>
+            </div>
 
-<div class="project">
-  <h2>🔹 Transformer-based Twitter Sentiment Analysis</h2>
+            <!-- CARD 4 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-line-chart'></i>
+                </div>
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> Python | RoBERTa | Scikit-learn | TF-IDF | NLP | GridSearchCV
-  </p>
+                <h2>RSS Trend Detection</h2>
 
-  <ul class="project-points">
-    <li>Built a <strong>sentiment analysis pipeline</strong> on Twitter data using pretrained <strong>RoBERTa</strong> to generate sentiment labels (Positive, Neutral, Negative) with confidence scores.</li>
+                <p>
+            Designed a multi-agent AI workflow that automatically collects,
+            clusters and analyzes RSS news feeds. Used embedding-based
+            trend detection and LLM-generated summaries for real-time
+            insight generation.
+                </p>
 
-    <li>Implemented <strong>text preprocessing and TF-IDF feature extraction</strong> using word and character n-grams for effective text representation.</li>
+                <span class="tech">
+                    Python • LangGraph • HDBSCAN • DBSCAN • Groq
+                </span>
 
-    <li>Applied <strong>pseudo-labeling with confidence weighting</strong> to train ML models (<strong>Logistic Regression, SVM, SGD</strong>) using transformer-generated labels.</li>
+                <a href="https://github.com/poojalatiwal/RSS-feed-trend" class="btn-box">View Project</a>
+            </div>
 
-    <li>Developed a <strong>two-stage classification system</strong> (Neutral vs Subjective → Positive vs Negative) with <strong>ensemble voting</strong> to improve prediction performance.</li>
+            <!-- CARD 5 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-chat'></i>
+                </div>
 
-    <li>Optimized model performance using <strong>GridSearchCV and cross-validation</strong>, evaluated with accuracy, macro-F1 score, and confusion matrix.</li>
-  </ul>
+                <h2>Sentiment Analysis</h2>
 
-  <a href="https://github.com/poojalatiwal/SociaMedia-Engagement" class="btn-box" target="_blank">View Project</a>
-</div>
+                <p>
+               Built a Twitter sentiment analysis system using transformer
+                models and ensemble learning techniques. Applied confidence-
+                based pseudo labeling and feature engineering to improve
+                classification performance.
+                </p>
 
-<div class="project">
-  <h2>🔹 Food Delivery Website (GoFoddie)</h2>
+                <span class="tech">
+                 Python • RoBERTa • NLP • TF-IDF • Scikit-Learn • GridSearchCV
+                </span>
 
-  <p class="tech-stack-text">
-    <strong>Tech Stack →</strong> MongoDB | Express.js | React.js | Node.js | JWT | Postman
-  </p>
+                <a href="https://github.com/poojalatiwal/SociaMedia-Engagement" class="btn-box">View Project</a>
+            </div>
 
-  <ul class="project-points">
-    <li>Built a full-stack food ordering and delivery platform using the MERN stack.</li>
-    <li>Developed secure REST APIs and implemented JWT-based authentication.</li>
-    <li>Created user and admin dashboards with search and filter functionality.</li>
-    <li>Tested APIs using Postman and optimized frontend responsiveness.</li>
-    <li>Designed a scalable, secure, and user-friendly system architecture.</li>
-  </ul>
-   <a href="https://github.com/poojalatiwal/Gofoodie" class="btn-box">View Project</a>
-</div>
+            <!-- CARD 6 -->
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class='bx bx-restaurant'></i>
+                </div>
 
-    </section>
-    
+                <h2>GoFoodie</h2>
+
+                <p>
+                  Developed a MERN-based food ordering platform featuring
+                  authentication, cart management, order tracking and admin
+                  dashboard functionality. Designed secure REST APIs and
+                  responsive user interfaces.
+                </p>
+
+                <span class="tech">
+                    MERN • JWT • REST API
+                </span>
+
+                <a href="https://github.com/poojalatiwal/Gofoodie" class="btn-box">View Project</a>
+            </div>
+
+        </div>
+
+        <button class="slide-btn next">
+            <i class='bx bx-chevron-right'></i>
+        </button>
+
+    </div>
+
+</section>
     <script src="main.js"></script>
 </body>
 </html>
